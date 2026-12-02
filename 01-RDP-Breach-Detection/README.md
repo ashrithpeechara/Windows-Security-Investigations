@@ -96,19 +96,19 @@ Compared relevant successful and failed authentication events to identify suspic
 
 ## 7. Evidence Screenshots
 
-Add the original investigation screenshots in this directory:
+The following screenshots document the investigation process and supporting evidence.
 
-`screenshots/`
+### Screenshot 01 — Event Overview
+![Event Overview](screenshots/01-event-overview.png)
 
-Recommended evidence:
+### Screenshot 02 — Failed Logon Analysis
+![Failed Logon Analysis](screenshots/02-failed-logon-analysis.png)
 
-| Screenshot | Description |
-|---|---|
-| `01-event-overview.png` | EVTX dataset overview |
-| `02-failed-logons.png` | Event ID 4625 analysis |
-| `03-successful-rdp-logon.png` | Event ID 4624 with Logon Type 10 |
-| `04-source-ip.png` | Source IP evidence |
-| `05-workstation-name.png` | Workstation hostname evidence |
+### Screenshot 03 — RDP Source IP
+![RDP Source IP](screenshots/03-rdp-source-ip.png)
+
+### Screenshot 04 — Workstation Identification
+![Workstation Identification](screenshots/04-workstation-identification.png)
 
 ## 8. Key Learning Outcomes
 
