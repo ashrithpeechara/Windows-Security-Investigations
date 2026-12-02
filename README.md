@@ -1,4 +1,4 @@
-#  Windows Security Investigations
+<h1 align="center">Windows Security Investigations</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
