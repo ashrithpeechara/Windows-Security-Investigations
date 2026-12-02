@@ -18,7 +18,7 @@ This repository documents practical SOC and DFIR investigations through event an
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 - Understand Windows event logging and endpoint telemetry.
 - Investigate authentication activities and suspicious logon behaviour.
@@ -32,7 +32,7 @@ This repository documents practical SOC and DFIR investigations through event an
 
 ---
 
-## 🛠️ Investigation Environment
+## Investigation Environment
 
 <p>
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
@@ -53,7 +53,7 @@ This repository documents practical SOC and DFIR investigations through event an
 
 ---
 
-## 🔍 Practical Investigations
+## Practical Investigations
 
 ### 01. RDP Breach Detection
 
@@ -126,7 +126,7 @@ Investigating a simulated USB malware delivery scenario in which an executable l
 
 ---
 
-## 📚 Windows Event ID Reference
+## Windows Event ID Reference
 
 ### Windows Security Events
 
@@ -157,7 +157,7 @@ Investigating a simulated USB malware delivery scenario in which an executable l
 
 ---
 
-## 🔬 Investigation Methodology
+## Investigation Methodology
 
 Each practical investigation follows a structured approach:
 
@@ -171,7 +171,7 @@ Each practical investigation follows a structured approach:
 
 ---
 
-## 📈 Investigation Workflow
+## Investigation Workflow
 
 ```mermaid
 flowchart TD
@@ -186,7 +186,7 @@ flowchart TD
 
 ---
 
-## 🧠 Skills Developed
+## Skills Developed
 
 <p>
   <img src="https://img.shields.io/badge/Windows%20Event%20Analysis-0078D6?style=flat-square" />
@@ -208,7 +208,7 @@ flowchart TD
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This repository contains educational cybersecurity investigations conducted in controlled lab environments using simulated scenarios and provided forensic log datasets.
 
